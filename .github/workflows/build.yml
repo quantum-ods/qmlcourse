@@ -40,7 +40,7 @@ jobs:
         run: uv sync --frozen
 
       - name: restore execution cache
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: qmlcourse/_build/execute
           key: execute-${{ hashFiles('uv.lock') }}-${{ hashFiles('qmlcourse/book/**/*.md') }}
